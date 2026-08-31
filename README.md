@@ -1,44 +1,63 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00C6FF,100:0072FF&height=200&section=header&text=Stretzx&fontSize=80&fontColor=ffffff&fontAlignY=35&desc=Saya%20hanya%20seorang%20pemula%20yang%20sedang%20mempelajari%20banyak%20hal&descSize=16&descAlignY=55&animation=fadeIn" alt="Profile Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00C6FF,100:0072FF&height=200&section=header&text=Stretzx&fontSize=80&fontColor=ffffff&fontAlignY=35&desc=%E5%8B%95%E3%81%8B%E3%81%8F%E3%81%93%E3%81%A8%E3%82%92%E5%AD%A6%E3%81%B6&descSize=18&descAlignY=55&animation=fadeIn" alt="Profile Banner" />
 </p>
 
-<h1 align="center">Hi, I'm Stretzx 👋</h1>
+<h1 align="center">こんにちは、Stretzxです 👋</h1>
 
 <p align="center">
-  <em>Saya hanya seorang pemula yang sedang mempelajari banyak hal tentang website, app, dan reverse engineering.</em>
+  <em>Saya hanya seorang pemula yang sedang mempelajari banyak hal tentang website, app, dan reverse engineering.</em><br/>
+  <em>一日一歩、成長し続ける</em> — Satu langkah sehari, terus bertumbuh.
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/stretzx_"><img src="https://img.shields.io/badge/Instagram-stretzx_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://github.com/Stretzx"><img src="https://img.shields.io/badge/GitHub-Stretzx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://sxbooster.biz.id"><img src="https://img.shields.io/badge/Website-sxbooster.biz.id-00C6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </p>
 
 ---
 
-## About Me
+## 🧑‍💻 Tentang Saya
 
-- 🔧 I build tools and apps for fun and learning
-- 📱 Currently exploring Android app development
-- 🌐 Learning fullstack web development
-- 🔍 Passionate about reverse engineering and security
-- 🛠️ Creator of **SxBooster** — a multi-purpose booster tool for Android
-- 📖 Always hungry for new knowledge and challenges
-- 💡 I believe in learning by doing
+- 🔧 Membangun tools dan aplikasi untuk belajar
+- 📱 Eksplorasi Android app development
+- 🌐 Belajar fullstack web development
+- 🔍 Passionate di reverse engineering & security
+- 🛠️ Creator **SxBooster** — multi-purpose booster tool untuk Android
+- 📖 Selalu lapar ilmu baru dan tantangan baru
+- 💡 Percaya belajar dengan cara melakukan
+
+> 「弱いことを言い訳にしない」— Jangan jadikan kelemahan sebagai alasan.
 
 ---
 
-## What I'm Into
+## 🎯 Yang Saya Sukai
 
-- Android modding and app tinkering
+- Android modding dan app tinkering
 - Reverse engineering experiments
 - Android internals
-- Small tools, patches, and random ideas
-- Learning by trying, failing, fixing, and trying again
+- Small tools, patches, dan ide-ide random
+- Belajar dengan cara mencoba, gagal, memperbaiki, dan mencoba lagi
 
 ---
 
-## Tech Stack
+## 🗡️ Favorite Anime Character
+
+<p align="center">
+  <img src="https://static.wikia.nocookie.net/wistoria/images/b/b3/Elfaria_anime.png" alt="Elfaria Albis Serfort" width="250" />
+</p>
+
+<h3 align="center">Elfaria Albis Serfort エルファリア・アルヴィス・セルフォルト</h3>
+
+<p align="center">
+  <em>「杖と剣のウィストリア」— Wistoria: Wand and Sword</em><br/>
+  <em>Magia Vander · Ice Faction Leader · The strongest mage who believes in the sword.</em>
+</p>
+
+> 「 Even though the world says wand is everything, she waits for the boy who wields a sword. 」
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
@@ -55,34 +74,27 @@
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🚀 SxBooster</h3>
-      <p>A multi-purpose Android booster tool for Free Fire and Mobile Legends — no Shizuku dependency required.</p>
+      <p>Multi-purpose Android booster untuk Free Fire & Mobile Legends — tanpa Shizuku.</p>
       <p><img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" /></p>
       <p><a href="https://github.com/Stretzx/sxbooster">View Project →</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>💬 GlassSpamV2</h3>
-      <p>An advanced spam automation tool with a sleek glassmorphism UI design.</p>
-      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=FFD43B" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" /></p>
-      <p><a href="https://github.com/Stretzx/GlassSpamV2">View Project →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>🌐 limups.github.io</h3>
-      <p>Personal portfolio website — clean, responsive, and minimal.</p>
+      <p>Portfolio website — clean, responsive, minimal.</p>
       <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" /></p>
       <p><a href="https://github.com/Stretzx/limups.github.io">View Project →</a></p>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
       <h3>📦 More Coming Soon...</h3>
-      <p>I'm constantly working on new projects and learning new things. Stay tuned!</p>
-      <p><img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" /></p>
+      <p>Terus belajar, terus membangun. Nantikan project baru saya!</p>
       <p><a href="https://github.com/Stretzx?tab=repositories">View All Repos →</a></p>
     </td>
   </tr>
@@ -90,7 +102,7 @@
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Stretzx&show_icons=true&theme=radical&hide_border=false&count_private=true" alt="GitHub Stats" width="48%" />
@@ -108,5 +120,6 @@
 </p>
 
 <p align="center">
-  <em>Android-only, but still building.</em>
+  <em>Android-only, but still building. 📱</em><br/>
+  <em>「続けることは力である」— Melanjutkan adalah kekuatan.</em>
 </p>
