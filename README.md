@@ -42,12 +42,20 @@
 
 ## 🗡️ Favorite Anime
 
-**Elfaria Albis Serfort** — エルファリア・アルヴィス・セルフォルト
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Stretzx/Stretzx/main/images/elfaria.jpg" alt="Elfaria Albis Serfort" width="350" />
+</p>
 
-杖と剣のウィストリア — Wistoria: Wand and Sword  
-Magia Vander · Ice Faction Leader · The strongest mage who believes in the sword.
+<h3 align="center">Elfaria Albis Serfort — エルファリア・アルヴィス・セルフォルト</h3>
 
-> 「 Even though the world says wand is everything, she waits for the boy who wields a sword. 」
+<p align="center">
+  <em>杖と剣のウィストリア — Wistoria: Wand and Sword</em><br/>
+  <em>Magia Vander · Ice Faction Leader · The strongest mage who believes in the sword.</em>
+</p>
+
+<blockquote align="center">
+  「 Even though the world says wand is everything, she waits for the boy who wields a sword. 」
+</blockquote>
 
 ---
 
